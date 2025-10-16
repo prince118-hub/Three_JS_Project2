@@ -1,0 +1,12 @@
+# Ignore all node_modules in subfolders
+**/node_modules/
+
+# Ignore build/output folders
+**/dist/
+**/build/
+**/.vite/
+
+# Ignore environment and system files
+**/.env
+.DS_Store
+Thumbs.db
